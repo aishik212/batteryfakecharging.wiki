@@ -1,9 +1,9 @@
 Welcome to the batteryfakecharging wiki!
 A simple script to emulate battery charging and discharging on android devices
 
-**REQUIREMENTS: **You will need adb installed and a linux system to run the bash commands.
-you can download and install ADB from here [https://www.xda-developers.com/install-adb-windows-macos-linux/](XDA - ADB instruction)
-**INSTRUCTIONS: **clone the project go to the project folder
+<b>REQUIREMENTS:</b>You will need adb installed and a linux system to run the bash commands.<br><br>
+you can download and install ADB from here [https://www.xda-developers.com/install-adb-windows-macos-linux/](XDA - ADB instruction)<br><br>
+<b>INSTRUCTIONS:</b>clone the project go to the project folder
 
 
 ***
