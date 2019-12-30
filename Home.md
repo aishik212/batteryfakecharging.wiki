@@ -26,7 +26,7 @@ on the terminal where 5 in the amount of time to wait to change battery level yo
 
 ![](https://i.imgur.com/Mpagjby.png)
 ***
-# To emulate discharging 
+# To reset battery 
 enter <br>
 `adb shell dumpsys battery reset`<br>
 on the terminal to reset the test
